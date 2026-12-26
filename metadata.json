@@ -1,0 +1,6 @@
+{
+  "name": "میز مطالعه — یادداشت‌ها و تنظیمات",
+  "description": "نسخه وب و موبایل میز مطالعه شامل بخش یادداشت‌ها و تنظیمات، قابل نصب روی آیفون و میزبانی روی گیت‌هاب پیجز",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
